@@ -6,7 +6,7 @@ Training Duration: 6 Months
 
 ## Day 1: Introduction to Data Analytics
 
-Date: [Actual Training Date]
+Date: 29 june 2026
 
 ### Topics Covered
 - Introduction to Data Analytics
